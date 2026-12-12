@@ -1,0 +1,2431 @@
+{
+  "meta": {
+    "total_derivational_affixes": 241,
+    "by_target_pos": {
+      "atlıq": 46,
+      "kelbetlik": 85,
+      "feyil": 110
+    },
+    "cleanup_stats": {
+      "unique_kelbetlik": 85,
+      "reclassified_blue_noun_rows": 46,
+      "unique_atlıq": 46,
+      "empty_rows_dropped": 51,
+      "unique_feyil": 110,
+      "explicit_fixes_applied": 2,
+      "disharmonic_typos_excluded": 3
+    }
+  },
+  "affixes": [
+    {
+      "affix": "gish-le",
+      "text": "-gish-le",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "ǵısh-la",
+      "text": "-ǵısh-la",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "gishle",
+      "text": "-gishle",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "imsire",
+      "text": "-imsire",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ińkire",
+      "text": "-ińkire",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ińsere",
+      "text": "-ińsere",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ińsire",
+      "text": "-ińsire",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "ımsıra",
+      "text": "-ımsıra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıńqıra",
+      "text": "-ıńqıra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıńsara",
+      "text": "-ıńsara",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵıshla",
+      "text": "-ǵıshla",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "irken",
+      "text": "-irken",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "msıra",
+      "text": "-msıra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sımaq",
+      "text": "-sımaq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi kemsitiw, mısqıllaw mánisin bildiredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ırqan",
+      "text": "-ırqan",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "alaq",
+      "text": "-alaq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi siyrek qollanılıp, ózleri jalǵanǵan atlıqtan ańlatılǵan zatlarǵa kishireytiw-erkeletiw mánilerin beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "anaq",
+      "text": "-anaq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "awıq",
+      "text": "-awıq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "aǵan",
+      "text": "-aǵan",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "bala",
+      "text": "-bala",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "balı",
+      "text": "-balı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "bele",
+      "text": "-bele",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "beli",
+      "text": "-beli",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "egen",
+      "text": "-egen",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ekiw",
+      "text": "-ekiw",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gile",
+      "text": "-gile",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gish",
+      "text": "-gish",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı ásbap-úskeneler atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gish",
+      "text": "-gish",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ilde",
+      "text": "-ilde",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "indi",
+      "text": "-indi",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Affiksi is-háreket nátiyjesinde payda bolǵan zatlardıń atamasın jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "indi",
+      "text": "-indi",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "irey",
+      "text": "-irey",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "irke",
+      "text": "-irke",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ińki",
+      "text": "-ińki",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kesh",
+      "text": "-kesh",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kile",
+      "text": "-kile",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kish",
+      "text": "-kish",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı ásbap-úskeneler atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kish",
+      "text": "-kish",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mala",
+      "text": "-mala",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "malı",
+      "text": "-malı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mash",
+      "text": "-mash",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mele",
+      "text": "-mele",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "meli",
+      "text": "-meli",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "pala",
+      "text": "-pala",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "palı",
+      "text": "-palı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "pele",
+      "text": "-pele",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "peli",
+      "text": "-peli",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qash",
+      "text": "-qash",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qıla",
+      "text": "-qıla",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qısh",
+      "text": "-qısh",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı ásbap-úskeneler atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qısh",
+      "text": "-qısh",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shaq",
+      "text": "-shaq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Geypara atlıq sózlerge jalǵanıp kishireytiw mánsin ańlatadı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shaq",
+      "text": "-shaq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shań",
+      "text": "-shań",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shek",
+      "text": "-shek",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Geypara atlıq sózlerge jalǵanıp kishireytiw mánsin ańlatadı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shek",
+      "text": "-shek",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sheń",
+      "text": "-sheń",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shik",
+      "text": "-shik",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Ayırım atlıq sózlerge jalǵanıp kishireytiwshi máni beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shil",
+      "text": "-shil",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shiy",
+      "text": "-shiy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shıl",
+      "text": "-shıl",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shıq",
+      "text": "-shıq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Ayırım atlıq sózlerge jalǵanıp kishireytiwshi máni beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shıy",
+      "text": "-shıy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sire",
+      "text": "-sire",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sıra",
+      "text": "-sıra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "wish",
+      "text": "-wish",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Affiksi feyilden qural, buyım atların bildiretuǵın atlıqlar jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "wısh",
+      "text": "-wısh",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyilden qural, buyım atların bildiretuǵın atlıqlar jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ılda",
+      "text": "-ılda",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ındı",
+      "text": "-ındı",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi is-háreket nátiyjesinde payda bolǵan zatlardıń atamasın jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ındı",
+      "text": "-ındı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıray",
+      "text": "-ıray",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ırqa",
+      "text": "-ırqa",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıńqı",
+      "text": "-ıńqı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵıla",
+      "text": "-ǵıla",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Dawamlılıq máni bildiriwshi affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵısh",
+      "text": "-ǵısh",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı ásbap-úskeneler atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵısh",
+      "text": "-ǵısh",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ası",
+      "text": "-ası",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ası",
+      "text": "-ası",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "biy",
+      "text": "-biy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "biy",
+      "text": "-biy",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "bıy",
+      "text": "-bıy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "daq",
+      "text": "-daq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "dar",
+      "text": "-dar",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "day",
+      "text": "-day",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "dey",
+      "text": "-dey",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "dıq",
+      "text": "-dıq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "esi",
+      "text": "-esi",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "esi",
+      "text": "-esi",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gek",
+      "text": "-gek",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Affiksi feyilden hár túrli qural, buyım atamaların bidiredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gek",
+      "text": "-gek",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ger",
+      "text": "-ger",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gin",
+      "text": "-gin",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gir",
+      "text": "-gir",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "gir",
+      "text": "-gir",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "góy",
+      "text": "-góy",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ire",
+      "text": "-ire",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "jan",
+      "text": "-jan",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "1. Tuwısqanlıqtı bildiretuǵın atlıqlarǵa jalǵanıp húrmetlew, sıpayılıq, erkeletiw mánilerin ańlatadı. 2. Menshikli adam atlarına jalǵanıp, erkeletiw hám húrmetlew mánilerin bildiredi.",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "jiy",
+      "text": "-jiy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "jıy",
+      "text": "-jıy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kek",
+      "text": "-kek",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ker",
+      "text": "-ker",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kin",
+      "text": "-kin",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "kir",
+      "text": "-kir",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "lan",
+      "text": "-lan",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "laq",
+      "text": "-laq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi siyrek qollanılıp, ózleri jalǵanǵan atlıqtan ańlatılǵan zatlarǵa kishireytiw-erkeletiw mánilerin beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "las",
+      "text": "-las",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "geypara sın, waqıt, muǵdar ráwishlerge qosılıwınan jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "las",
+      "text": "-las",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "lat",
+      "text": "-lat",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "geypara sın, waqıt, muǵdar ráwishlerge qosılıwınan jasaladı",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "len",
+      "text": "-len",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "les",
+      "text": "-les",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "geypara sın, waqıt, muǵdar ráwishlerge qosılıwınan jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "les",
+      "text": "-les",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "let",
+      "text": "-let",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "geypara sın, waqıt, muǵdar ráwishlerge qosılıwınan jasaladı",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "lik",
+      "text": "-lik",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "lıq",
+      "text": "-lıq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mis",
+      "text": "-mis",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mıq",
+      "text": "-mıq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "mıs",
+      "text": "-mıs",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "naq",
+      "text": "-naq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ndi",
+      "text": "-ndi",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ndı",
+      "text": "-ndı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "piy",
+      "text": "-piy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "pıy",
+      "text": "-pıy",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qaq",
+      "text": "-qaq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qar",
+      "text": "-qar",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qın",
+      "text": "-qın",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qır",
+      "text": "-qır",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ray",
+      "text": "-ray",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "rey",
+      "text": "-rey",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "san",
+      "text": "-san",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sen",
+      "text": "-sen",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sha",
+      "text": "-sha",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atlıq sózlerge jalǵanıp kishireytiwshi máni beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "she",
+      "text": "-she",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atlıq sózlerge jalǵanıp kishireytiwshi máni beredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shi",
+      "text": "-shi",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "shı",
+      "text": "-shı",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sin",
+      "text": "-sin",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sit",
+      "text": "-sit",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "siz",
+      "text": "-siz",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sın",
+      "text": "-sın",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sıt",
+      "text": "-sıt",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sız",
+      "text": "-sız",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "tay",
+      "text": "-tay",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Ayırım janlı zatlardı bildiretuǵın atlıqlarǵa jalǵanadı hám erkeletiw mánisin bildiredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "tay",
+      "text": "-tay",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "tey",
+      "text": "-tey",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "wik",
+      "text": "-wik",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "wıl",
+      "text": "-wıl",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "xor",
+      "text": "-xor",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıra",
+      "text": "-ıra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵaq",
+      "text": "-ǵaq",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Affiksi feyilden hár túrli qural, buyım atamaların bidiredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵaq",
+      "text": "-ǵaq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵar",
+      "text": "-ǵar",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵın",
+      "text": "-ǵın",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵır",
+      "text": "-ǵır",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "ǵır",
+      "text": "-ǵır",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "al",
+      "text": "-al",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "an",
+      "text": "-an",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "aq",
+      "text": "-aq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ar",
+      "text": "-ar",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ay",
+      "text": "-ay",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ba",
+      "text": "-ba",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "be",
+      "text": "-be",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "da",
+      "text": "-da",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "da",
+      "text": "-da",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "de",
+      "text": "-de",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "de",
+      "text": "-de",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ek",
+      "text": "-ek",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "el",
+      "text": "-el",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "en",
+      "text": "-en",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "er",
+      "text": "-er",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ey",
+      "text": "-ey",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ge",
+      "text": "-ge",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gi",
+      "text": "-gi",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı mánilerdegi atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "gi",
+      "text": "-gi",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ik",
+      "text": "-ik",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ik",
+      "text": "-ik",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "il",
+      "text": "-il",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "im",
+      "text": "-im",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattı ańlatatuǵın atlıqlar jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "in",
+      "text": "-in",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattıń atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "in",
+      "text": "-in",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "iq",
+      "text": "-iq",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "",
+      "source": "Feyil jasawshı affiksler.docx"
+    },
+    {
+      "affix": "ir",
+      "text": "-ir",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "is",
+      "text": "-is",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "it",
+      "text": "-it",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ke",
+      "text": "-ke",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ki",
+      "text": "-ki",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı mánilerdegi atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ki",
+      "text": "-ki",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ki",
+      "text": "-ki",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "la",
+      "text": "-la",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "atawısh sózlerge jalǵanıp dórendi túbir feyiller jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "le",
+      "text": "-le",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "atawısh sózlerge jalǵanıp dórendi túbir feyiller jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "li",
+      "text": "-li",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "lı",
+      "text": "-lı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ma",
+      "text": "-ma",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "me",
+      "text": "-me",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "na",
+      "text": "-na",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "na",
+      "text": "-na",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ne",
+      "text": "-ne",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "eliklewishlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "pa",
+      "text": "-pa",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "pe",
+      "text": "-pe",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Zattıń belgili bir is-háreket nátiyjesinde payda bolǵan belgisin bildiretuǵı kelbetlikler jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qa",
+      "text": "-qa",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qı",
+      "text": "-qı",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı mánilerdegi atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qı",
+      "text": "-qı",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "qı",
+      "text": "-qı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ra",
+      "text": "-ra",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "re",
+      "text": "-re",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sa",
+      "text": "-sa",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "se",
+      "text": "-se",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "si",
+      "text": "-si",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "sı",
+      "text": "-sı",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ta",
+      "text": "-ta",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "te",
+      "text": "-te",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıl",
+      "text": "-ıl",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ım",
+      "text": "-ım",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattı ańlatatuǵın atlıqlar jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ın",
+      "text": "-ın",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattıń atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ın",
+      "text": "-ın",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıq",
+      "text": "-ıq",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıq",
+      "text": "-ıq",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ır",
+      "text": "-ır",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıs",
+      "text": "-ıs",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ıt",
+      "text": "-ıt",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ńa",
+      "text": "-ńa",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵa",
+      "text": "-ǵa",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵı",
+      "text": "-ǵı",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Feyil tiykarlarınan hárqıylı mánilerdegi atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ǵı",
+      "text": "-ǵı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": false,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "a",
+      "text": "-a",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "a",
+      "text": "-a",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "atawısh sózlerge jalǵanıwı arqalı jasaladı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "e",
+      "text": "-e",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "e",
+      "text": "-e",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "i",
+      "text": "-i",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "i",
+      "text": "-i",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "front",
+      "vowel_initial": true,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "k",
+      "text": "-k",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "l",
+      "text": "-l",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "m",
+      "text": "-m",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattı ańlatatuǵın atlıqlar jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "n",
+      "text": "-n",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Affiksi feyil tiykarınan ańlatılǵan is-háreket negizinde payda bolǵan zattıń atamaların jasaydı",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "n",
+      "text": "-n",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "q",
+      "text": "-q",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Feyillerden kelbetlik jasaytuǵın affiksler",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "r",
+      "text": "-r",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "t",
+      "text": "-t",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "y",
+      "text": "-y",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Affiksi tuwısqanlıqtı bildiretuǵın atlıqlardıń ayırımlarına jalǵanıp húrmetlew, sıpayılıq, erkeletiw mánilerin bildiredi",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "y",
+      "text": "-y",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ı",
+      "text": "-ı",
+      "target_pos": "feyil",
+      "tag": "Sóz jasawshı qosımta (feyil jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh tiykarlı dórendi feyiller",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ı",
+      "text": "-ı",
+      "target_pos": "kelbetlik",
+      "tag": "Sóz jasawshı qosımta (kelbetlik jasawshı)",
+      "harmony": "back",
+      "vowel_initial": true,
+      "description": "Atawısh sózlerden kelbelik jasaytuǵın affiksler:",
+      "source": "affix_data.xlsx"
+    },
+    {
+      "affix": "ń",
+      "text": "-ń",
+      "target_pos": "atlıq",
+      "tag": "Sóz jasawshı qosımta (atlıq jasawshı)",
+      "harmony": "any",
+      "vowel_initial": false,
+      "description": "Affiksi feyillerden atlıq jasaydı",
+      "source": "affix_data.xlsx"
+    }
+  ]
+}

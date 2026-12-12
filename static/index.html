@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="kaa" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qaraqalpaqsha Morfologiyalıq Analizator</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --root-bg: #dbeafe;
+      --root-text: #1e40af;
+      --root-border: #93c5fd;
+      --deriv-bg: #fce7f3;
+      --deriv-text: #9d174d;
+      --plural-bg: #fef3c7;
+      --plural-text: #92400e;
+      --poss-bg: #ede9fe;
+      --poss-text: #5b21b6;
+      --case-bg: #dcfce7;
+      --case-text: #166534;
+      --neg-bg: #fee2e2;
+      --neg-text: #991b1b;
+      --tense-bg: #ffedd5;
+      --tense-text: #9a3412;
+      --person-bg: #cffafe;
+      --person-text: #155e75;
+      --dict-bg: #ecfdf5;
+      --dict-text: #047857;
+      --guess-bg: #fffbeb;
+      --guess-text: #b45309;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #263244;
+      --primary: #3b82f6;
+      --primary-hover: #60a5fa;
+      --root-bg: #1e3a8a;
+      --root-text: #dbeafe;
+      --root-border: #3b82f6;
+      --deriv-bg: #500724;
+      --deriv-text: #fbcfe8;
+      --plural-bg: #451a03;
+      --plural-text: #fde68a;
+      --poss-bg: #2e1065;
+      --poss-text: #ddd6fe;
+      --case-bg: #052e16;
+      --case-text: #bbf7d0;
+      --neg-bg: #450a0a;
+      --neg-text: #fecaca;
+      --tense-bg: #431407;
+      --tense-text: #fed7aa;
+      --person-bg: #083344;
+      --person-text: #a5f3fc;
+      --dict-bg: #064e3b;
+      --dict-text: #a7f3d0;
+      --guess-bg: #451a03;
+      --guess-text: #fcd34d;
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand h1 {
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .input-label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--muted);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 92px;
+      resize: vertical;
+      padding: 13px 15px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 1.05rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    textarea:focus {
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.08s;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
+
+    .examples {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .examples-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .example-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-weight: 500;
+    }
+
+    .stat-pill strong {
+      color: var(--text);
+    }
+
+    .results-section {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .results-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .word-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .word-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .word-original {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .dict-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .dict-badge.found {
+      background: var(--dict-bg);
+      color: var(--dict-text);
+    }
+
+    .dict-badge.guess {
+      background: var(--guess-bg);
+      color: var(--guess-text);
+    }
+
+    .morpheme-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 8px;
+    }
+
+    .morpheme-plus {
+      display: flex;
+      align-items: center;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 1rem;
+      user-select: none;
+    }
+
+    .morpheme {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8px 13px;
+      border-radius: 10px;
+      min-width: 78px;
+    }
+
+    .morpheme-text {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .morpheme-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
+
+    .morpheme.root {
+      background: var(--root-bg);
+      color: var(--root-text);
+      border: 1px solid var(--root-border);
+    }
+
+    .morpheme.suf-deriv  { background: var(--deriv-bg);  color: var(--deriv-text); }
+    .morpheme.suf-plural { background: var(--plural-bg); color: var(--plural-text); }
+    .morpheme.suf-poss   { background: var(--poss-bg);   color: var(--poss-text); }
+    .morpheme.suf-case   { background: var(--case-bg);   color: var(--case-text); }
+    .morpheme.suf-neg    { background: var(--neg-bg);    color: var(--neg-text); }
+    .morpheme.suf-tense  { background: var(--tense-bg);  color: var(--tense-text); }
+    .morpheme.suf-person { background: var(--person-bg); color: var(--person-text); }
+
+    .definition-box {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .definition-box strong {
+      color: var(--text);
+    }
+
+    .empty-state, .error-state {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .error-state {
+      color: var(--neg-text);
+      background: var(--neg-bg);
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .theme-btn {
+        align-self: flex-end;
+      }
+      .btn-group {
+        width: 100%;
+      }
+      .btn-primary {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Qaraqalpaqsha Morfologiyalıq Analizator</h1>
+        <p>Sózlerdi hám gáplerdi túbir hám qosımtalarǵa avtomat túrde ajıratıwshı qural</p>
+      </div>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Temanı ózgertiw">
+        Qarańǵı tema
+      </button>
+    </header>
+
+    <section class="card">
+      <label class="input-label" for="textInput">Sóz yamasa gáp kirgiziń (latın álipbesinde):</label>
+      <textarea
+        id="textInput"
+        placeholder="Mısalı: kárxanalarımızda yamasa Kelinler kárxanalarǵa baradı"
+        spellcheck="false"
+      ></textarea>
+
+      <div class="controls">
+        <div class="btn-group">
+          <button id="analyzeBtn" class="btn-primary" type="button">Analiz qılıw</button>
+          <button id="clearBtn" class="btn-secondary" type="button">Tazalaw</button>
+        </div>
+        <span style="font-size: 0.8rem; color: var(--muted);">Ctrl + Enter — tez analiz</span>
+      </div>
+
+      <div class="examples">
+        <div class="examples-title">Mısallar</div>
+        <div class="example-chips">
+          <button class="chip" type="button" data-sample="kárxanalarımızda">kárxanalarımızda</button>
+          <button class="chip" type="button" data-sample="bilimlilerdiń">bilimlilerdiń</button>
+          <button class="chip" type="button" data-sample="Aq ayıwlar suwǵa tústi">Aq ayıwlar suwǵa tústi</button>
+          <button class="chip" type="button" data-sample="Men oǵan kitabım haqqında ayttım">Men oǵan kitabım haqqında ayttım</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="statsBar" class="stats-bar" aria-live="polite"></div>
+
+    <section id="resultsSection" class="results-section" aria-live="polite"></section>
+  </div>
+
+  <script>
+    const POS_LABELS = {
+      atlıq: "Atlıq",
+      feyil: "Feyil",
+      kelbetlik: "Kelbetlik",
+      ráwish: "Ráwish",
+      sanlıq: "Sanlıq",
+      almasıq: "Almasıq",
+      tirkewish: "Tirkewish",
+      dáneker: "Dáneker",
+      tańlaq: "Tańlaq",
+      janapay: "Janapay",
+      eliklewish: "Eliklewish",
+      shılaw: "Shılaw",
+      úndew: "Tańlaq",
+      modal: "Modal sóz",
+      basqa: "Basqa",
+      belgisiz: "Belgisiz",
+    };
+
+    const textInput = document.getElementById("textInput");
+    const analyzeBtn = document.getElementById("analyzeBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const resultsSection = document.getElementById("resultsSection");
+    const statsBar = document.getElementById("statsBar");
+    const themeToggle = document.getElementById("themeToggle");
+
+    // Theme handling
+    const savedTheme = localStorage.getItem("kaa-theme") || "light";
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      localStorage.setItem("kaa-theme", next);
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      themeToggle.textContent = theme === "dark" ? "Jaqtı tema" : "Qarańǵı tema";
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getSuffixClass(tag) {
+      const t = tag.toLowerCase();
+      if (t.includes("jasawshı") || t.includes("dáreje")) return "suf-deriv";
+      if (t.includes("kóplik") && !t.includes("bet") && !t.includes("tartım") && !t.includes("shaq") && !t.includes("meyil")) return "suf-plural";
+      if (t.includes("tartım")) return "suf-poss";
+      if (t.includes("seplig")) return "suf-case";
+      if (t.includes("bolımsız")) return "suf-neg";
+      if (t.includes("shaq") || t.includes("meyil") || t.includes("feyil") || t.includes("háreket")) return "suf-tense";
+      return "suf-person";
+    }
+
+    function renderResults(data) {
+      if (!data.results || data.results.length === 0) {
+        resultsSection.innerHTML = `<div class="empty-state">Analiz qılıw ushın sóz tabılmadı.</div>`;
+        return;
+      }
+
+      const header = `
+        <div class="results-header">
+          <span>Analiz nátiyjesi</span>
+          <span>Jámi sózler: ${data.count}</span>
+        </div>
+      `;
+
+      const cards = data.results.map((item) => {
+        const posLabel = POS_LABELS[item.pos] || item.pos;
+        const badgeClass = item.found_in_dict ? "found" : "guess";
+        const badgeText = item.found_in_dict ? "Sózlikte bar" : "Qaǵıyda tiykarında";
+
+        let morphemesHtml = `
+          <div class="morpheme root">
+            <span class="morpheme-text">${escapeHtml(item.root)}</span>
+            <span class="morpheme-tag">Túbir · ${escapeHtml(posLabel)}</span>
+          </div>
+        `;
+
+        if (item.suffixes && item.suffixes.length > 0) {
+          for (const suf of item.suffixes) {
+            const cls = getSuffixClass(suf.tag);
+            morphemesHtml += `
+              <span class="morpheme-plus">+</span>
+              <div class="morpheme ${cls}">
+                <span class="morpheme-text">${escapeHtml(suf.text)}</span>
+                <span class="morpheme-tag">${escapeHtml(suf.tag)}</span>
+              </div>
+            `;
+          }
+        }
+
+        const defHtml = item.definition
+          ? `<div class="definition-box"><strong>Túsindirmesi:</strong> ${escapeHtml(item.definition)}</div>`
+          : "";
+
+        return `
+          <article class="word-card">
+            <div class="word-top">
+              <span class="word-original">${escapeHtml(item.original)}</span>
+              <span class="dict-badge ${badgeClass}">${badgeText}</span>
+            </div>
+            <div class="morpheme-row">${morphemesHtml}</div>
+            ${defHtml}
+          </article>
+        `;
+      }).join("");
+
+      resultsSection.innerHTML = header + cards;
+    }
+
+    async function runAnalysis() {
+      const text = textInput.value.trim();
+      if (!text) {
+        resultsSection.innerHTML = `<div class="empty-state">Iltimas, analiz qılıw ushın sóz yamasa gáp kirgiziń.</div>`;
+        return;
+      }
+
+      analyzeBtn.disabled = true;
+      analyzeBtn.textContent = "Analiz qılınbaqta...";
+      try {
+        const res = await fetch("/api/analyze", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text }),
+        });
+        if (!res.ok) {
+          throw new Error("Server qáteligi: " + res.status);
+        }
+        const data = await res.json();
+        renderResults(data);
+      } catch (err) {
+        resultsSection.innerHTML = `<div class="error-state">Qátelik júz berdi: ${escapeHtml(err.message)}</div>`;
+      } finally {
+        analyzeBtn.disabled = false;
+        analyzeBtn.textContent = "Analiz qılıw";
+      }
+    }
+
+    async function loadStats() {
+      try {
+        const res = await fetch("/api/stats");
+        if (!res.ok) return;
+        const data = await res.json();
+        const topPos = Object.entries(data.pos_counts || {})
+          .filter(([k]) => k !== "basqa" && k !== "belgisiz")
+          .slice(0, 4);
+
+        const pills = [
+          `<span class="stat-pill">Sózlikte: <strong>${(data.total_words || 0).toLocaleString()}</strong> sóz</span>`,
+          ...topPos.map(
+            ([pos, count]) =>
+              `<span class="stat-pill">${escapeHtml(POS_LABELS[pos] || pos)}: <strong>${count.toLocaleString()}</strong></span>`
+          ),
+        ];
+        statsBar.innerHTML = pills.join("");
+      } catch (_) {
+        // Ignore stats error silently
+      }
+    }
+
+    analyzeBtn.addEventListener("click", runAnalysis);
+    clearBtn.addEventListener("click", () => {
+      textInput.value = "";
+      resultsSection.innerHTML = "";
+      textInput.focus();
+    });
+
+    textInput.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+        runAnalysis();
+      }
+    });
+
+    document.querySelectorAll(".chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        textInput.value = btn.dataset.sample || "";
+        runAnalysis();
+      });
+    });
+
+    loadStats();
+  </script>
+</body>
+</html>
